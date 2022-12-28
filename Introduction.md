@@ -26,8 +26,8 @@ This is an addon for the plugin [BedWars1058](https://github.com/andrei1058/BedW
 ### **API**
 ```
 <dependency>
- <groupId>me.defender</groupId>
+ <groupId>com.github.IamTheDefender</groupId>
  <artifactId>BedWars1058-ItemRotation</artifactId>
- <version>1.0</version>
+ <version>version</version>
 </dependency>
 ```
