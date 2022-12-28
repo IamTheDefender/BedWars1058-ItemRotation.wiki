@@ -1,13 +1,17 @@
 # **What is this?**
-This is an addon for the plugin [BedWars1058](https://github.com/andrei1058/BedWars1058/tree/master/bedwars-plugin), this plugin is inspired by the popular category of the server called **Hypixel**, they recently added **Rotation Item** category to their server and this plugin adds somewhat similar category. This plugin is free and open source!
+The Rotation Item addon is designed for use with the BedWars1058 plugin in Minecraft. It was inspired by the Rotation Item category on the Hypixel server, which was recently added to their server. This addon adds a similar category to your Minecraft server, allowing you to enjoy the same type of exciting and unpredictable gameplay. The Rotation Item addon is free to use and is open source, meaning that the source code is freely available for users to modify.
 
 ---
 # **Installation**
-- Place this plugin's jar into your server's plugins folder.
-- Make sure you have ProtocolLib installed and Java 11.
-- Item Rotation addon supports 1.8.8 to 1.19.2
-- Start your server
-- Make sure to change config.yml according to your likings.
+To install and use the Rotation Item addon:
+
+- Download the plugin's jar file and place it in the plugins folder of your Minecraft server.
+- Ensure that you have **ProtocolLib** and **Java 11** installed on your server.
+- Start your server.
+- The Rotation Item addon is compatible with Minecraft versions **1.8.8 to 1.19.2**.
+- After starting the server, you can customize the configuration settings in the config.yml file to suit your preferences.
+
+After completing these steps, the Rotation Item addon should be properly installed and ready for use on your Minecraft server.
 
 ---
 
