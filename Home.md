@@ -1,8 +1,8 @@
 # Navigation
 
 # Introduction
-- [`What is this?`](/introduction.md) 
-- [`Installation`](/introduction.md)
+- [`What is this?`](https://github.com/IamTheDefender/BedWars1058-ItemRotation/wiki/Introduction) 
+- [`Installation`](https://github.com/IamTheDefender/BedWars1058-ItemRotation/wiki/Introduction)
 
 # Commands
 - /itemrotation nextItem (When executed this will make the next item in the rotation be selected.)
