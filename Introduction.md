@@ -16,7 +16,7 @@ After completing these steps, the Rotation Item addon should be properly install
 ---
 
 # **Developer API**
- **Note, API class have static methods that can be used for ease of access. and RotationItem can be used to add more Items, look at the premade code given, located in `me.defender.itemrotation.items`**
+ **It's worth noting that the API class for the Rotation Item addon includes static methods that can be easily accessed for various purposes. The RotationItem class can be used to add additional items to the Rotation Item category, and you can find premade code examples in the `me.defender.itemrotation.items` package. Using these resources can help make it easier to customize and extend the functionality of the Rotation Item addon on your Minecraft server.**
 
 ## **Maven**
 ### **JitPack repository**
